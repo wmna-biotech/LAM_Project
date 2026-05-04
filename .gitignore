@@ -1,0 +1,14 @@
+# Données brutes volumineuses
+data/raw/*.gz
+data/raw/*.soft
+data/raw/GSE37642_family.soft.gz
+
+# Fichiers Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements
+.env
+*.pkl
+
